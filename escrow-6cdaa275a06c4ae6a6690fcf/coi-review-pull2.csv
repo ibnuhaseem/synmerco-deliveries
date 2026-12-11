@@ -1,0 +1,85 @@
+vendor_id,contract_tier,certificate_id,status,failed rules,coverages concerned
+VN-5101,T2,COI-9002,deficient,C-05,GL_OCC expired 2025-12-05
+VN-5102,T3,COI-9003,renew,C-06,GL_OCC expires 2026-01-20
+VN-5103,T1,COI-9004,deficient,C-04,GL_AGG 1000000 below 2000000
+VN-5104,T2,COI-9005,compliant,none,
+VN-5105,T2,COI-9006,renew,C-06,EL_EACH expires 2026-01-10
+VN-5106,T2,COI-9007,deficient,C-02,
+VN-5107,T2,COI-9008,compliant,none,
+VN-5108,T1,COI-9010,compliant,none,
+VN-5109,T2,COI-9012,compliant,none,
+VN-5110,T1,COI-9013,compliant,none,
+VN-5111,T2,COI-9014,renew,C-06,AUTO_CSL expires 2026-01-12
+VN-5112,T3,COI-9015,compliant,none,
+VN-5113,T1,COI-9016,compliant,none,
+VN-5114,T1,COI-9017,deficient,C-07,
+VN-5115,T2,COI-9018,deficient,C-05,WC expired 2025-11-30
+VN-5116,T2,COI-9019,deficient,C-07,
+VN-5117,T1,COI-9020,deficient,C-08,
+VN-5118,T2,COI-9021,compliant,none,
+VN-5119,T1,COI-9022,compliant,none,
+VN-5120,T3,COI-9023,deficient,C-05,UMB expired 2025-11-23
+VN-5121,T2,COI-9025,compliant,none,
+VN-5122,T2,COI-9026,compliant,none,
+VN-5123,T3,COI-9027,compliant,none,
+VN-5124,T1,COI-9028,compliant,none,
+VN-5125,T2,COI-9029,deficient,C-03,WC
+VN-5126,T2,COI-9030,deficient,C-07,
+VN-5127,T2,COI-9031,deficient,C-07,
+VN-5128,T2,COI-9032,deficient,C-07,
+VN-5129,T3,COI-9033,deficient,C-07,
+VN-5130,T2,COI-9034,deficient,C-02,
+VN-5131,T3,COI-9035,compliant,none,
+VN-5132,T1,COI-9036,deficient,C-05,WC expired 2025-12-09
+VN-5133,T2,COI-9037,compliant,none,
+VN-5134,T3,COI-9038,compliant,none,
+VN-5135,T1,COI-9039,compliant,none,
+VN-5136,T2,COI-9040,deficient,C-04,GL_AGG 1000000 below 2000000
+VN-5137,T1,COI-9041,deficient,C-03,GL_OCC
+VN-5138,T2,COI-9042,deficient,C-04,EL_EACH 500000 below 1000000
+VN-5139,T2,COI-9043,compliant,none,
+VN-5140,T3,COI-9044,deficient,C-05,WC expired 2025-11-24
+VN-5141,T1,COI-9045,deficient,C-08,
+VN-5142,T3,COI-9046,deficient,C-04,AUTO_CSL 500000 below 1000000
+VN-5143,T1,COI-9047,compliant,none,
+VN-5144,T1,COI-9048,deficient,C-07,
+VN-5145,T1,COI-9049,compliant,none,
+VN-5146,T3,COI-9050,compliant,none,
+VN-5147,T1,COI-9051,compliant,none,
+VN-5148,T1,COI-9052,deficient,C-04,EL_EACH 250000 below 500000
+VN-5149,T2,COI-9053,deficient,C-05,AUTO_CSL expired 2025-12-09
+VN-5150,T1,COI-9054,compliant,none,
+VN-5151,T1,COI-9055,deficient,C-04,EL_EACH 250000 below 500000
+VN-5152,T2,COI-9056,compliant,none,
+VN-5153,T2,COI-9057,compliant,none,
+VN-5154,T1,COI-9058,renew,C-06,WC expires 2025-12-31
+VN-5155,T1,COI-9059,deficient,C-03,WC
+VN-5156,T1,COI-9061,compliant,none,
+VN-5157,T3,COI-9062,compliant,none,
+VN-5158,T1,COI-9063,deficient,C-08,
+VN-5159,T2,COI-9064,compliant,none,
+VN-5160,T1,COI-9065,deficient,C-05,WC expired 2025-12-03
+VN-5161,T3,COI-9066,compliant,none,
+VN-5162,T2,COI-9067,renew,C-06,AUTO_CSL expires 2026-01-18
+VN-5163,T1,COI-9068,deficient,C-03,GL_OCC
+VN-5164,T1,COI-9069,deficient,C-03,GL_OCC
+VN-5165,T3,,deficient,C-01,
+VN-5166,T2,COI-9070,compliant,none,
+VN-5167,T3,COI-9071,compliant,none,
+VN-5168,T3,COI-9072,deficient,C-08,
+VN-5169,T2,COI-9073,compliant,none,
+VN-5170,T2,COI-9074,deficient,C-03,AUTO_CSL
+VN-5171,T2,COI-9075,deficient,C-04,GL_OCC 500000 below 1000000
+VN-5172,T2,COI-9076,deficient,C-03,GL_OCC
+VN-5173,T2,COI-9077,deficient,C-07,
+VN-5174,T3,COI-9078,compliant,none,
+VN-5175,T2,COI-9079,compliant,none,
+VN-5176,T2,COI-9080,deficient,C-04,GL_AGG 1000000 below 2000000
+VN-5177,T1,COI-9081,deficient,C-04,GL_AGG 1000000 below 2000000
+VN-5178,T2,COI-9082,deficient,C-07,
+VN-5179,T1,,deficient,C-01,
+VN-5180,T1,COI-9083,deficient,C-02,
+VN-5181,T1,COI-9084,compliant,none,
+VN-5182,T1,,deficient,C-01,
+VN-5183,T2,COI-9085,compliant,none,
+VN-5184,T1,COI-9086,compliant,none,
