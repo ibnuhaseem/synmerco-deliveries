@@ -162,4 +162,9 @@ PULL 1 authoritative: note 2026-12-10 01:35:44 UTC, SHA-256 a72445c5b950a6e50c1c
 | coi-review-pull1.csv (D2) | 84 | a72445c5b950a6e50c1cf13c929fc6147e8673b1f4d7bf3ff0a5166a704107d9 |
 | coi-review-pull2.csv (D3) | 84 | a72445c5b950a6e50c1cf13c929fc6147e8673b1f4d7bf3ff0a5166a704107d9 |
 
+```synmerco-data
+a72445c5b950a6e50c1cf13c929fc6147e8673b1f4d7bf3ff0a5166a704107d9 coi-review-pull1.csv
+a72445c5b950a6e50c1cf13c929fc6147e8673b1f4d7bf3ff0a5166a704107d9 coi-review-pull2.csv
+```
+
 Method: review-policy.md applied exactly as of review date 2025-12-31 — latest certificate per vendor (highest received_date, then highest certificate_id), rules C-01 to C-08, status per section 3, coverages concerned per section 3. Computed with a script (review-pull1.py) from the raw source files; 84 rows, one per vendor, in vendor_id order.
